@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+pnpm-lock.yaml
+
+# Vite
+dist/
+
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.suo
+*.vscode-test
+
+# Logs
+*.log
+
+# Others
+*.env
